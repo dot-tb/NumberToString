@@ -23,12 +23,12 @@ while (reminder != 0)
     numberOfDigits++;
 }
 
-Console.WriteLine($"There is {numberOfDigits} digits in this number.");
+//123Console.WriteLine($"There is {numberOfDigits} digits in this number.");
 
 var iterations = numberOfDigits / 3;
 if (numberOfDigits % 3 != 0) iterations++;
 
-Console.WriteLine($"We need {iterations} iterations");
+//Console.WriteLine($"We need {iterations} iterations");
 
 Dictionary<int, string> ThousandsAndHigher = new()
 {
@@ -103,7 +103,7 @@ internal static class Converter
         var hundreds = number / 100;
         var tensAndOnes = number - hundreds * 100;
 
-        var tensString = "";
+        var tensString = string.Empty;
         switch (tensAndOnes)
         {
             case 0:
