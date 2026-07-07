@@ -1,0 +1,14 @@
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\bin\Debug\net10.0\NumberToString.exe
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\bin\Debug\net10.0\NumberToString.deps.json
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\bin\Debug\net10.0\NumberToString.runtimeconfig.json
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\bin\Debug\net10.0\NumberToString.dll
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\bin\Debug\net10.0\NumberToString.pdb
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\obj\Debug\net10.0\NumberToString.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\obj\Debug\net10.0\NumberToString.AssemblyInfoInputs.cache
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\obj\Debug\net10.0\NumberToString.AssemblyInfo.cs
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\obj\Debug\net10.0\NumberToString.csproj.CoreCompileInputs.cache
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\obj\Debug\net10.0\NumberToString.dll
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\obj\Debug\net10.0\refint\NumberToString.dll
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\obj\Debug\net10.0\NumberToString.pdb
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\obj\Debug\net10.0\NumberToString.genruntimeconfig.cache
+C:\Users\Delran\RiderProjects\NumberToString\NumberToString\obj\Debug\net10.0\ref\NumberToString.dll
